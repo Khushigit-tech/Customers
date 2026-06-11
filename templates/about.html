@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Admin Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <!-- Left Sidebar Menu -->
+        <aside class="sidebar">
+            <div class="logo">
+                <h2>Admin Panel</h2>
+            </div>
+            <nav class="menu">
+                <ul>
+                    <li><a href="/" class="menu-item">Dashboard</a></li>
+                    <li><a href="/customers" class="menu-item">Customers</a></li>
+                    <li><a href="/about" class="menu-item active">About Us</a></li>
+                    <li><a href="/contact" class="menu-item">Contact Us</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="content">
+            <header class="topbar">
+                <h1>About Us</h1>
+            </header>
+            
+            <section class="dashboard-content">
+                <div class="card">
+                    <h2>{{ about.title }}</h2>
+                    <p>{{ about.description }}</p>
+                </div>
+
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h3>Founded</h3>
+                        <p>{{ about.founded }}</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Mission</h3>
+                        <p>{{ about.mission }}</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Team Size</h3>
+                        <p>{{ about.team_size }}</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Our Values</h3>
+                    <ul class="values-list">
+                        <li>✓ Customer Excellence</li>
+                        <li>✓ Innovation & Technology</li>
+                        <li>✓ Integrity & Transparency</li>
+                        <li>✓ Teamwork & Collaboration</li>
+                    </ul>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
